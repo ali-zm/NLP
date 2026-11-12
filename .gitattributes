@@ -1,0 +1,2 @@
+CA1/tinyStory.parquet filter=lfs diff=lfs merge=lfs -text
+CA4/Workshop.rar filter=lfs diff=lfs merge=lfs -text

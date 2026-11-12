@@ -1,0 +1,4 @@
+$d68635ef-e04a-4a27-87c7-6e5d3e19fc72²ºid ÿÿÿÿÿÿÿÿÿ*string085vector ÿÿÿÿÿÿÿÿÿ*fixed_size_list:float:102408text ÿÿÿÿÿÿÿÿÿ*string08!doc_id ÿÿÿÿÿÿÿÿÿ*string08'law_category ÿÿÿÿÿÿÿÿÿ*string08&person_type ÿÿÿÿÿÿÿÿÿ*string08#doc_type ÿÿÿÿÿÿÿÿÿ*string08$	authority ÿÿÿÿÿÿÿÿÿ*string08'approval_year ÿÿÿÿÿÿÿÿÿ*int3208"article	 ÿÿÿÿÿÿÿÿÿ*string08#language
+ ÿÿÿÿÿÿÿÿÿ*string08is_ocr ÿÿÿÿÿÿÿÿÿ*bool08%page_number ÿÿÿÿÿÿÿÿÿ*int3208"'
+lance.auto_cleanup.older_than14days"!
+lance.auto_cleanup.interval20
